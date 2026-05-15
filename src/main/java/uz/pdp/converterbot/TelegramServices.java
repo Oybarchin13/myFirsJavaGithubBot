@@ -91,7 +91,6 @@ public class TelegramServices {
 
 
     public Member currentMember(String chatId){
-
         return createOrGetMember(chatId, null);
     }
 
