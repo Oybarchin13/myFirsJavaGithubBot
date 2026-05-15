@@ -1,0 +1,13 @@
+
+
+spring:
+  mongodb:
+    host: localhost
+    port: 27017
+    database: converter_bot
+
+
+application:
+  bot-token: 8623632777:AAG6arp2pfkZuogQQB1pGoD8LOu_8i4Mcaw
+  bot-username: currency_info12_bot
+  centeral-bank-api: https://cbu.uz/uz/arkhiv-kursov-valyut/json/
