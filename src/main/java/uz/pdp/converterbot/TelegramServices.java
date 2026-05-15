@@ -99,6 +99,8 @@ public class TelegramServices {
             Member newMem = new Member();
             newMem.setChatId(chatId);
             newMem.setName(name);
+
+
             newMem.setCreatedAt(LocalDateTime.now());
             newMem.setUpdateAt(LocalDateTime.now());
             return memberRepository.save(newMem);
